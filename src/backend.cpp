@@ -71,15 +71,15 @@ Backend::Backend(QObject *parent) : QObject(parent) {
     // was the tiled or maximized rectangle, and the maximized flag was set for
     // a normal window, so the next launch filled the screen. Drop both keys.
     discardSavedWindowGeometry();
-    loadOmarchyTheme();
-    watchOmarchyTheme();
+    loadSigmaOSTheme();
+    watchSigmaOSTheme();
     connect(&m_themeWatcher, &QFileSystemWatcher::fileChanged, this, [this]() {
-        loadOmarchyTheme();
-        watchOmarchyTheme();
+        loadSigmaOSTheme();
+        watchSigmaOSTheme();
     });
     connect(&m_themeWatcher, &QFileSystemWatcher::directoryChanged, this, [this]() {
-        loadOmarchyTheme();
-        watchOmarchyTheme();
+        loadSigmaOSTheme();
+        watchSigmaOSTheme();
     });
 }
 
@@ -541,7 +541,7 @@ void Backend::setDarkMode(bool darkMode) {
         return;
 
     m_darkMode = darkMode;
-    loadOmarchyTheme();
+    loadSigmaOSTheme();
     emit darkModeChanged();
 }
 
@@ -553,7 +553,7 @@ void Backend::setTextScale(qreal textScale) {
     emit textScaleChanged();
 }
 
-void Backend::loadOmarchyTheme() {
+void Backend::loadSigmaOSTheme() {
     const QString colorsPath = QDir::homePath()
         + QStringLiteral("/.local/state/sigmaos/current/theme/colors.toml");
     QString themeMode;
@@ -627,7 +627,7 @@ void Backend::loadOmarchyTheme() {
     emit themeColorsChanged();
 }
 
-void Backend::watchOmarchyTheme() {
+void Backend::watchSigmaOSTheme() {
     const QStringList watched = m_themeWatcher.files() + m_themeWatcher.directories();
     if (!watched.isEmpty())
         m_themeWatcher.removePaths(watched);

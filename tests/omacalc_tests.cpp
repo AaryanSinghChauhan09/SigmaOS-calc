@@ -447,7 +447,7 @@ private slots:
         }
     }
 
-    void showsErrorInTheOmarchyLanguage() {
+    void showsErrorInTheSigmaOSLanguage() {
         QTemporaryDir directory;
         QFile language(directory.filePath(QStringLiteral("language")));
         QVERIFY(language.open(QIODevice::WriteOnly));
@@ -473,7 +473,7 @@ private slots:
         QCOMPARE(Backend::formatNumber(1e15), QStringLiteral("1e+15"));
     }
 
-    void loadsCurrentOmarchyTheme() {
+    void loadsCurrentSigmaOSTheme() {
         QTemporaryDir homeDirectory;
         QVERIFY(homeDirectory.isValid());
 
@@ -485,7 +485,7 @@ private slots:
         QVERIFY(qputenv("HOME", homeDirectory.path().toUtf8()));
 
         const QString themeDirectory = homeDirectory.path()
-            + QStringLiteral("/.local/state/omarchy/current/theme");
+            + QStringLiteral("/.local/state/sigmaos/current/theme");
         QVERIFY(QDir().mkpath(themeDirectory));
 
         QFile colorsFile(themeDirectory + QStringLiteral("/colors.toml"));
