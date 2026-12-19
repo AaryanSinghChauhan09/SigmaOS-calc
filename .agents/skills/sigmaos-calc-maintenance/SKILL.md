@@ -1,6 +1,6 @@
 ---
 name: sigmaos-calc-maintenance
-description: Maintain SigmaOS-calc (sigmaos): Maintain SigmaOS-calc implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-calc (sigmaos): Maintain SigmaOS-calc implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-calc Maintenance & Parity Skill
