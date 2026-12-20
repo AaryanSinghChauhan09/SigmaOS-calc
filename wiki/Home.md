@@ -1,6 +1,6 @@
 # SigmaOS-calc
 
-SigmaOS -calc component.
+> Forked from SigmaOS/omacalc (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
