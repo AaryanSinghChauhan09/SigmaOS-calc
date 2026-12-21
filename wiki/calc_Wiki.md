@@ -1,6 +1,6 @@
 # SigmaOS-calc Component Wiki
 
-SigmaOS SigmaOS-calc component
+A dead-simple calculator built with Qt Quick and C++ that automatically follows the SigmaOS theme and system dark/light mode
 
 ## Overview
 
