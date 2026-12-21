@@ -1,6 +1,6 @@
 [component]
 name = "sigmaos-calc"
-description = "> Forked from SigmaOS/omacalc (MIT). See `SIGMAOS_FORK.md`"
+description = "SigmaOS-calc — Office component for SigmaOS."
 id = "sigmaos-calc"
 kind = "component"
 license = "GPL-3.0-or-later"
