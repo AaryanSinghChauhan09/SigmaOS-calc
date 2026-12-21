@@ -3,7 +3,7 @@ name = "sigmaos-calc"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-calc"
+description = "A dead-simple calculator built with Qt Quick and C++ that automatically follows the SigmaOS theme and system dark/light mode"
 [[bin]]
 name = "sigmaos-calc"
 path = "src/main.rs"
