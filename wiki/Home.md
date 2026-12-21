@@ -2,7 +2,7 @@
 
 ## Overview
 
-`SigmaOS-calc` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-calc` — A dead-simple calculator built with Qt Quick and C++ that automatically follows the SigmaOS theme and system dark/light mode. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
