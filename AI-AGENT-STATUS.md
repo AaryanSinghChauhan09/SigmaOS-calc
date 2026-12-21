@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-calc
-- **Description:** SigmaOS-calc — Office component for SigmaOS.
+- **Description:** A dead-simple calculator built with Qt Quick and C++ that automatically follows the SigmaOS theme and system dark/light mode
 - **Implementation:** Rust — 1 source file(s), ~56 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs(skill): sync skills/ mirror with filled .agents status (2026-12-21)
-- **Working tree:** clean
+- **Last commit:** docs: normalize fork attribution + refresh README/wiki identity (2026-12-21)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 

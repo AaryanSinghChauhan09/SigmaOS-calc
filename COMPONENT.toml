@@ -1,6 +1,6 @@
 [component]
 name = "sigmaos-calc"
-description = "SigmaOS-calc — Office component for SigmaOS."
+description = "A dead-simple calculator built with Qt Quick and C++ that automatically follows the SigmaOS theme and system dark/light mode"
 id = "sigmaos-calc"
 kind = "component"
 license = "GPL-3.0-or-later"
