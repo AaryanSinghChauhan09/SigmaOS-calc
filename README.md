@@ -1,11 +1,8 @@
 # fk-omacalc
 
-> Forked from SigmaOS/omacalc (MIT). See `SIGMAOS_FORK.md`.
-
 A dead-simple calculator built with Qt Quick and C++ that automatically follows the SigmaOS theme and system dark/light mode.
 
 <img width="800" alt="Omacalc with the Tokyo Night theme" src="screenshots/omacalc.png" />
-
 
 ## Install
 
