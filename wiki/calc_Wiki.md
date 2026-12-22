@@ -6,7 +6,7 @@ A dead-simple calculator built with Qt Quick and C++ that automatically follows 
 
 SigmaOS-calc is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-calc`
 
 **Depends on:** (none)
 
