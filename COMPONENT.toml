@@ -1,5 +1,5 @@
 [component]
-name = "sigmaos-calc"
+name = "SigmaOS-calc"
 description = "A dead-simple calculator built with Qt Quick and C++ that automatically follows the SigmaOS theme and system dark/light mode"
 id = "sigmaos-calc"
 kind = "component"
